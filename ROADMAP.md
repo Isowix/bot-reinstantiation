@@ -65,7 +65,7 @@ The owner settled the v0.3 decisions. See [settled owner decisions](docs/apprent
 - The **owner decides** when the next cycle starts. Size and drift readings are advisory flags only, never automatic triggers.
 - The owner review budget is **10 items per week** by default; overflow queues by priority.
 - In phase 5, the originals are **archived and frozen indefinitely** and **never deleted**. An idle frozen original costs no usage. Throwaway test copies may still be deleted in protocol step 8 only.
-- The repository is licensed under **Apache-2.0**. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+- The repository's original work is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)**, changed from Apache-2.0 on 2026-12-19. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
 ## Next — trial the apprenticeship draft
 

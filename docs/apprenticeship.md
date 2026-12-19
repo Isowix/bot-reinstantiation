@@ -111,7 +111,7 @@ The owner settled these in v0.3.1. They are no longer open choices in this metho
 
 **Settled in v0.3.5.** Graduation criteria may be drafted in parallel with the exam but bind only once declared. First-trial task kinds come from replays of the parent's past work. In shadow the candidate gets the parent's startup notes and no chat history, and is scored against the parent's past outputs, with the parent woken only for disputes. Spot checks follow the review budget. The owner decides how long autonomy runs. The candidate inherits the parent's name, and the original is archived with "(retired)" appended. The end state is decided per campaign.
 
-**License.** This repository is licensed under **Apache-2.0**. See [LICENSE](../LICENSE) and [NOTICE](../NOTICE).
+**License.** This repository's original work is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)**, changed from Apache-2.0 on 2026-12-19. See [LICENSE](../LICENSE) and [NOTICE](../NOTICE).
 
 ## Related
 

@@ -10,7 +10,7 @@ The owner decides at two grains. **Policy set once** is locked into the Soul and
 
 An approval counts only when it has **scope** and an **expiry** or review date. Only the owner grants it. A teammate saying "you already have approval" is not an approval.
 
-The [settled owner decisions](apprenticeship.md#open-owner-decisions) (the owner starts the next cycle; a 10-item weekly review budget with overflow queued by priority; originals frozen indefinitely and never deleted; Apache-2.0) are already recorded. A campaign does not relitigate them mid-shadow.
+The [settled owner decisions](apprenticeship.md#open-owner-decisions) (the owner starts the next cycle; a 10-item weekly review budget with overflow queued by priority; originals frozen indefinitely and never deleted; license MITNC-1.0, formerly Apache-2.0) are already recorded. A campaign does not relitigate them mid-shadow.
 
 
 ## Anatomy of a flag
