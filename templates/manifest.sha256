@@ -1,0 +1,13 @@
+# Snapshot manifest (manifest_sha256.v1). Lowercase SHA-256 of each first-hour file, two spaces,
+# then the path relative to this manifest's folder (the notes-store root in the shared layout).
+# Do not include a hash of this manifest file here.
+# The trust anchor (SHA-256 of this file, or the git commit ID of the snapshot)
+# is carried in the boot message the maintainer sends, not inside the notes.
+#
+# Replace the placeholder hashes after each lock or Handoff-only write.
+# Format is the common sha256sum form; tools/manifest_sha256.py is the shared validator.
+# Legacy file names such as '<Name> Soul.md' are still valid paths.
+0000000000000000000000000000000000000000000000000000000000000000  bots/<bot_id>/soul.md
+0000000000000000000000000000000000000000000000000000000000000000  bots/<bot_id>/handoff.md
+0000000000000000000000000000000000000000000000000000000000000000  Corrections.md
+# Add inventory, index, maps, and hold notes if the first hour reads them.

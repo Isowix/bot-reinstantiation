@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+
+# Private files: never commit. private/redaction-terms.json holds the shared
+# redaction terms (same file name and schema as ShadowClone; this repo reads only "terms").
+/private/
+**/redaction-terms.json
+**/redaction-terms.json.*
+*.private.json*

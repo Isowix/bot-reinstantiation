@@ -1,0 +1,10 @@
+{
+ "schema": "redaction_terms.v1",
+ "note": "EXAMPLE with placeholders. Copy to private/redaction-terms.json (git-ignored) and fill in. Same file name and schema as ShadowClone; this repo reads only terms. Never commit the real file.",
+ "terms": [
+  "<real host names>",
+  "<bot names>",
+  "<account names>",
+  "<personal names>"
+ ]
+}
